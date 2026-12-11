@@ -1,0 +1,32 @@
+{
+  "base": "./art/cover-base.webp?v=1796967858381",
+  "cover": "./art/cover.webp?v=1796967858381",
+  "size": [
+    940,
+    1316
+  ],
+  "items": [],
+  "motifs": [],
+  "winterEffects": false,
+  "glow": {
+    "at": [
+      310,
+      790
+    ],
+    "color": "#ffd378",
+    "size": 0.42,
+    "intensity": 0.75,
+    "flicker": true
+  },
+  "particles": {
+    "kind": "petals",
+    "area": [
+      220,
+      260,
+      500,
+      620
+    ],
+    "count": 26,
+    "size": 0.13
+  }
+}
