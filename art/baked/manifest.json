@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "card": "my-card",
+  "entries": [
+    {
+      "key": "base|my-card|1.15|1.5",
+      "name": "base",
+      "normal": "base-normal.webp?v=1796967858381",
+      "surface": "base-surface.webp?v=1796967858381"
+    }
+  ]
+}
