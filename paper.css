@@ -72,6 +72,43 @@ h1 {
 }
 main[data-renderer='webgl'] canvas { visibility: visible; }
 main[data-renderer='webgl'] .proof, main[data-open='true'] .proof { visibility: hidden; }
+
+/* 手机提示：点一下翻开 */
+.tap-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 16%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: rgba(255, 251, 243, .82);
+  border: 1px solid rgba(169, 118, 47, .35);
+  box-shadow: 0 4px 18px rgba(60, 40, 20, .12);
+  color: #8a6224;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 6;
+  backdrop-filter: blur(6px);
+  animation: hint-breathe 2.2s ease-in-out infinite;
+  transition: opacity .35s ease, transform .35s ease;
+}
+
+.tap-hint .hand { font-size: 16px; line-height: 1; }
+
+.tap-hint.hide { opacity: 0; transform: translateX(-50%) translateY(8px); }
+
+@keyframes hint-breathe {
+  0%, 100% { transform: translateX(-50%) scale(1); }
+  50% { transform: translateX(-50%) scale(1.05); }
+}
+
+main[data-open='true'] .tap-hint { opacity: 0; pointer-events: none; }
 #letter {
   position: absolute;
   left: var(--page-x);
