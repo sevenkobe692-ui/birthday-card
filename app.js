@@ -26,6 +26,8 @@ function flip() {
   main.dataset.open = String(open);
   $('#letter').hidden = !open;
   syncToggleButton();
+  const hint = document.getElementById('tapHint');
+  if (hint) hint.classList.toggle('hide', open);
   scene?.setOpen(open);
   if (open) music.start();
 }
